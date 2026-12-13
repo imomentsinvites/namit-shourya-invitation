@@ -245,6 +245,21 @@ export default function App() {
         <SceneParticles type="rose" count={5} />
       </section>
 
+      <section className="awaiting-scene" aria-labelledby="awaiting-title">
+        <div className="awaiting-border" aria-hidden="true" />
+        <div className="awaiting-ornament" aria-hidden="true">✦</div>
+        <span className="eyebrow" data-reveal>WITH LOVE & BLESSINGS</span>
+        <h2 className="script-heading" id="awaiting-title" data-reveal>Awaiting Your Presence</h2>
+        <div className="awaiting-names" data-reveal>
+          <p>Ankita-Nimitesh Dixit</p>
+          <p>Hridaan Dixit</p>
+          <p>Madhu</p>
+          <p>Vicky</p>
+          <span className="awaiting-separator">✧</span>
+          <p>All Relatives &amp; Friends</p>
+        </div>
+      </section>
+
       <section className="finale-scene">
         <div className="finale-arch" aria-hidden="true" />
         <span className="eyebrow" data-reveal>THE MOMENT IS GETTING CLOSER</span>
