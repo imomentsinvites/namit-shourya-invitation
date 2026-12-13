@@ -67,9 +67,6 @@ export default function EventSection({ event }: { event: WeddingEvent }) {
             <p className="event-time-line">{renderTimeLine(event.time)}</p>
             {event.secondaryTime && <p className="event-meal event-time-line">{renderTimeLine(event.secondaryTime)}</p>}
           </div>
-          <div className="event-location">
-            <span>{event.location}</span>
-          </div>
         </div>
       </div>
       <span className="event-side-note" aria-hidden="true">A DAY TO REMEMBER</span>
