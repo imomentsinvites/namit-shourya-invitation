@@ -56,10 +56,12 @@ function Countdown() {
 
 export default function App() {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const finalFrameRef = useRef<HTMLCanvasElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
   const [muted, setMuted] = useState(false);
   const [entryStarted, setEntryStarted] = useState(false);
   const [scrollEnabled, setScrollEnabled] = useState(false);
+  const [entryFinished, setEntryFinished] = useState(false);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -135,16 +137,33 @@ export default function App() {
           ref={videoRef}
           className="hero-video"
           src={VIDEO_URL}
-          poster={POSTER_URL}
           playsInline
           preload="none"
           onTimeUpdate={(event) => {
+            // Keep the original behaviour: enable scrolling during the final 10 seconds.
             const { currentTime, duration } = event.currentTarget;
             if (duration && duration - currentTime <= 10) setScrollEnabled(true);
           }}
-          onEnded={() => setScrollEnabled(true)}
+          onEnded={(event) => {
+            // Freeze the last decoded frame above the poster when playback completes.
+            const video = event.currentTarget;
+            video.pause();
+            const canvas = finalFrameRef.current;
+            if (canvas && video.videoWidth && video.videoHeight) {
+              canvas.width = video.videoWidth;
+              canvas.height = video.videoHeight;
+              const context = canvas.getContext("2d");
+              if (context) {
+                context.drawImage(video, 0, 0, canvas.width, canvas.height);
+                setEntryFinished(true);
+              }
+            }
+            // Keep the original end-of-video fallback as well.
+            setScrollEnabled(true);
+          }}
           onError={() => setScrollEnabled(true)}
         />
+        <canvas ref={finalFrameRef} className={`hero-final-frame ${entryFinished ? "is-visible" : ""}`} aria-hidden="true" />
         {!entryStarted && (
           <div className="tap-open-wrap">
             <span className="tap-open-pill">Tap to Open</span>
