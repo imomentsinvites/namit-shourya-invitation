@@ -253,9 +253,10 @@ export default function App() {
           <h2 className="script-heading" id="awaiting-title" data-reveal>Awaiting Your Presence</h2>
           <div className="awaiting-flourish" aria-hidden="true"><span />✧<span /></div>
           <div className="awaiting-names" data-reveal>
-            <p className="awaiting-primary">Ankita-Nimitesh Dixit</p>
+            <p>Ankita &amp; Nimitesh Dixit</p>
             <p>Hridaan Dixit</p>
-            <div className="awaiting-family-pair"><p>Madhu</p><p>Vicky</p></div>
+            <p>Madhu</p>
+            <p>Vicky</p>
             <span className="awaiting-separator">✦</span>
             <p className="awaiting-guests">All Relatives &amp; Friends</p>
           </div>
