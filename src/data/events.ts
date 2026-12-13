@@ -43,7 +43,7 @@ export const events: WeddingEvent[] = [
     id: "wedding",
     dateLabel: "Monday · 18 January 2027",
     title: "Wedding",
-    time: "Reception of Baraat · 4:00 PM",
+    time: "Baraat · 2:00 PM",
     secondaryTime: "Wedding Ceremony · 6:00 PM",
     location: venue,
     eyebrow: "The beginning of forever",
