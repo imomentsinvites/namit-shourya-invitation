@@ -91,7 +91,7 @@ button.scratch-bottom-note:hover{filter:brightness(1.2);transform:translateY(-1p
 .event-details p{margin:0}
 .event-time-line{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
 .event-time-value{display:inline-flex;align-items:baseline;gap:.16em;font-size:1.14em;font-weight:700;letter-spacing:.015em;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
-.event-time-number{font-size:1.12em;line-height:1;font-weight:700;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
+.event-time-number{font-size:1.02em;line-height:1;font-weight:700;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
 .event-time-period{font-size:1em;line-height:1;font-weight:700}
 .event-time-label{font-size:.94em}
 .event-meal{font-style:italic;color:#6e4423;font-size:20px;font-weight:600}
