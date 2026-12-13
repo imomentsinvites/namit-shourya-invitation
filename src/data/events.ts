@@ -4,7 +4,6 @@ export type WeddingEvent = {
   title: string;
   time: string;
   secondaryTime?: string;
-  location: string;
   eyebrow: string;
   particle: "leaf" | "marigold" | "rose";
 };
@@ -17,7 +16,6 @@ export const events: WeddingEvent[] = [
     dateLabel: "Sunday · 17 January 2027",
     title: "Tilak",
     time: "1:00 PM",
-    location: venue,
     eyebrow: "A day of blessings & traditions",
     particle: "rose",
   },
@@ -26,7 +24,6 @@ export const events: WeddingEvent[] = [
     dateLabel: "Sunday · 17 January 2027",
     title: "Engagement & Sangeet",
     time: "5:00 PM",
-    location: venue,
     eyebrow: "An evening of music & celebration",
     particle: "rose",
   },
@@ -35,7 +32,6 @@ export const events: WeddingEvent[] = [
     dateLabel: "Monday · 18 January 2027",
     title: "Haldi",
     time: "10:00 AM",
-    location: venue,
     eyebrow: "Sunshine, smiles & blessings",
     particle: "marigold",
   },
@@ -45,7 +41,6 @@ export const events: WeddingEvent[] = [
     title: "Wedding",
     time: "Baraat · 2:00 PM",
     secondaryTime: "Wedding Ceremony · 6:00 PM",
-    location: venue,
     eyebrow: "The beginning of forever",
     particle: "rose",
   },
